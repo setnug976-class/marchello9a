@@ -229,10 +229,10 @@ Project {
     text-align: center;
     padding: 40px 20px;
   }
-.footer h3 {
+footer h3 {
   color: #fce838;
 }
-  .footer h5 {
+footer h5 {
     color: #eaf2ff;
     margin-bottom: 10px;
   }
