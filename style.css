@@ -223,7 +223,7 @@ Project {
   }
 
   /* ===== FOOTER: 1 column ===== */
-  .footer {
+footer {
     background: #450d0d;
     color: #eaf2ff;
     text-align: center;
